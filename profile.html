@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara Katpar - Profile</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Sara Katpar</h1>
+
+        <nav>
+            <a href="profile.html">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <article>
+            <h2>About Me</h2>
+            <p>Helloooo, I am a CS student.</p>
+        </article>
+
+        <figure>
+            <img src="audi.jpeg" alt="Audi image">
+            <figcaption>It is a picture of MUN closing.</figcaption>
+        </figure>
+
+        <section id="about">
+            <h2>My Hobbies</h2>
+
+            <ul id="skills">
+                <li>My hobbies are writing</li>
+                <li>Reading</li>
+                <li>Learning new things</li>
+            </ul>
+
+            <aside>
+                I am currently doing Lab Assignment 2 of Web Dev course.
+            </aside>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form>
+
+                <p>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone">
+                </p>
+
+                <p>
+                    <label for="reason">Reason for Contact:</label>
+                    <select id="reason" name="reason" required>
+                        <option value="">-- Select a reason --</option>
+                        <option value="general">General Inquiry</option>
+                        <option value="project">Project</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="other">Other</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="message">Write your queries:</label>
+                    <br>
+                    <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+                </p>
+
+                <p>
+                    <label>
+                        <input type="checkbox" name="updates">
+                        I agree to receive updates.
+                    </label>
+                </p>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>My Tools &amp; Courses</h2>
+
+            <table border="1">
+                <caption>My Comfort Level with Tools and Courses</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Tool / Course</th>
+                        <th scope="col">Comfort Level</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">HTML</th>
+                        <td>Good</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Python</th>
+                        <td>Intermediate</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Java</th>
+                        <td>Intermediate</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sara Katpar. All rights reserved.</p>
+
+        <a href="https://www.linkedin.com/in/sara-katpar-8b13b0348/" target="_blank">LinkedIn</a>
+        <a href="https://www.google.com" target="_blank">Google</a>
+        <a href="https://www.github.com" target="_blank">GitHub</a>
+
+        <nav>
+            <a href="#skills">Skills</a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
